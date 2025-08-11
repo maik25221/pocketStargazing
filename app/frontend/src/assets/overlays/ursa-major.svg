@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <!-- Estilo general -->
+  <defs>
+    <style>
+      .line { stroke: currentColor; stroke-width: 2; opacity: 0.85; }
+      .star { fill: currentColor; opacity: 0.75; }
+      .figure { stroke: currentColor; stroke-width: 1.5; opacity: 0.35; fill: none; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+  <!-- Estrellas principales del Carro (aproximación artística) -->
+  <!-- Coordenadas pensadas para que reconozcas el "cazo" del Oso Mayor -->
+  <circle class="star" cx="30" cy="120" r="2.2"></circle>  <!-- Dubhe -->
+  <circle class="star" cx="50" cy="95" r="2"></circle>    <!-- Merak -->
+  <circle class="star" cx="78" cy="85" r="2"></circle>    <!-- Phecda -->
+  <circle class="star" cx="102" cy="92" r="2"></circle>    <!-- Megrez -->
+  <circle class="star" cx="125" cy="82" r="2.2"></circle>  <!-- Alioth -->
+  <circle class="star" cx="148" cy="88" r="2"></circle>    <!-- Mizar -->
+  <circle class="star" cx="165" cy="98" r="1.8"></circle>  <!-- Alkaid -->
+
+  <!-- Líneas del asterismo "El Carro" -->
+  <path class="line" d="M30,120 L50,95 L78,85 L102,92 L125,82 L148,88 L165,98"></path>
+
+  <!-- Asa del cazo (leve curvatura) -->
+  <path class="line" d="M102,92 C118,70 136,70 148,88"></path>
+
+  <!-- Contorno estilizado del Oso (overlay suave) -->
+  <path class="figure" d="M28,128
+    C40,110 60,88 90,82
+    C115,78 140,82 162,100
+    C170,108 172,118 165,125
+    C152,138 126,138 110,132
+    C95,126 74,126 60,128
+    C45,130 35,130 28,128 Z"></path>
+</svg>

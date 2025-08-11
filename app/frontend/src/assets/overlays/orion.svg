@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <style>
+      .line { stroke: currentColor; stroke-width: 2; opacity: 0.85; }
+      .star { fill: currentColor; opacity: 0.75; }
+      .figure { stroke: currentColor; stroke-width: 1.5; opacity: 0.35; fill: none; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+  <!-- Estrellas principales (aprox): Betelgeuse, Bellatrix, Cinturón (Alnitak/Alnilam/Mintaka), Saiph, Rigel -->
+  <circle class="star" cx="60" cy="50" r="2.3"></circle> <!-- Betelgeuse -->
+  <circle class="star" cx="125" cy="55" r="2"></circle>   <!-- Bellatrix -->
+  <circle class="star" cx="78" cy="100" r="1.9"></circle> <!-- Alnitak -->
+  <circle class="star" cx="100" cy="102" r="2.1"></circle> <!-- Alnilam -->
+  <circle class="star" cx="122" cy="98" r="1.9"></circle> <!-- Mintaka -->
+  <circle class="star" cx="70" cy="155" r="2"></circle>   <!-- Saiph -->
+  <circle class="star" cx="140" cy="160" r="2.3"></circle> <!-- Rigel -->
+
+  <!-- Conexiones típicas de la figura -->
+  <path class="line" d="M60,50 L125,55"></path>
+  <path class="line" d="M60,50 L78,100 L100,102 L122,98 L125,55"></path>
+  <path class="line" d="M78,100 L70,155 L140,160 L122,98"></path>
+
+  <!-- Contorno estilizado del cazador -->
+  <path class="figure" d="M55,48
+    C70,35 110,35 130,58
+    C140,70 140,88 130,100
+    C120,112 108,120 98,130
+    C85,142 80,150 70,155
+    C68,140 70,120 78,100
+    C85,85 90,70 85,60
+    C78,52 66,48 55,48 Z"></path>
+</svg>
